@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">IronTrack</string>
+    <string name="app_tagline">Track Your Progress. Build Your Strength.</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_nutrition">Nutrition</string>
+    <string name="nav_workout">Workout</string>
+    <string name="nav_progress">Progress</string>
+    <string name="nav_profile">Profile</string>
+</resources>
